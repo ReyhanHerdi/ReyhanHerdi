@@ -1,5 +1,5 @@
-### Hi there 👋
-
+# Hello 👋
+I’m a computer science student at Universitas Negeri Semarang. I have experience in mobile applications development by being a part of Bangkit Academy program for 6 months and being an intern at PT Global Data Inspirasi for 6 months.
 <!--
 **ReyhanHerdi/ReyhanHerdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
